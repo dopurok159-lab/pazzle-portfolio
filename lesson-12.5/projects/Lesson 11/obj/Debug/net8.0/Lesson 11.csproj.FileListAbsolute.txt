@@ -1,0 +1,17 @@
+C:\Users\hipocrit\Desktop\CODE\pazzle-portfolio\Lesson-11\projects\Lesson 11\obj\Debug\net8.0\Lesson 11.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hipocrit\Desktop\CODE\pazzle-portfolio\Lesson-11\projects\Lesson 11\obj\Debug\net8.0\Lesson 11.AssemblyInfoInputs.cache
+C:\Users\hipocrit\Desktop\CODE\pazzle-portfolio\Lesson-11\projects\Lesson 11\obj\Debug\net8.0\Lesson 11.AssemblyInfo.cs
+C:\Users\hipocrit\Desktop\CODE\pazzle-portfolio\Lesson-11\projects\Lesson 11\obj\Debug\net8.0\Lesson 11.csproj.CoreCompileInputs.cache
+C:\Users\hipocrit\Desktop\CODE\pazzle-portfolio\Lesson-11\projects\Lesson 11\obj\Debug\net8.0\Lesson 11.sourcelink.json
+C:\Users\hipocrit\Desktop\CODE\pazzle-portfolio\Lesson-11\projects\Lesson 11\bin\Debug\net8.0\Lesson 11.exe
+C:\Users\hipocrit\Desktop\CODE\pazzle-portfolio\Lesson-11\projects\Lesson 11\bin\Debug\net8.0\Lesson 11.deps.json
+C:\Users\hipocrit\Desktop\CODE\pazzle-portfolio\Lesson-11\projects\Lesson 11\bin\Debug\net8.0\Lesson 11.runtimeconfig.json
+C:\Users\hipocrit\Desktop\CODE\pazzle-portfolio\Lesson-11\projects\Lesson 11\bin\Debug\net8.0\Lesson 11.runtimeconfig.dev.json
+C:\Users\hipocrit\Desktop\CODE\pazzle-portfolio\Lesson-11\projects\Lesson 11\bin\Debug\net8.0\Lesson 11.dll
+C:\Users\hipocrit\Desktop\CODE\pazzle-portfolio\Lesson-11\projects\Lesson 11\bin\Debug\net8.0\Lesson 11.pdb
+C:\Users\hipocrit\Desktop\CODE\pazzle-portfolio\Lesson-11\projects\Lesson 11\obj\Debug\net8.0\Lesson 11.dll
+C:\Users\hipocrit\Desktop\CODE\pazzle-portfolio\Lesson-11\projects\Lesson 11\obj\Debug\net8.0\refint\Lesson 11.dll
+C:\Users\hipocrit\Desktop\CODE\pazzle-portfolio\Lesson-11\projects\Lesson 11\obj\Debug\net8.0\Lesson 11.pdb
+C:\Users\hipocrit\Desktop\CODE\pazzle-portfolio\Lesson-11\projects\Lesson 11\obj\Debug\net8.0\Lesson 11.genruntimeconfig.cache
+C:\Users\hipocrit\Desktop\CODE\pazzle-portfolio\Lesson-11\projects\Lesson 11\obj\Debug\net8.0\ref\Lesson 11.dll
+C:\Users\hipocrit\Desktop\CODE\pazzle-portfolio\Lesson-11\projects\Lesson 11\obj\Debug\net8.0\Lesson 11.csproj.Up2Date
